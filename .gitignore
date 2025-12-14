@@ -1,0 +1,87 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Authentication & Sensitive Data
+*.json
+!package.json
+auth_state.json
+*cookies*.txt
+*session*.txt
+*token*.txt
+
+# Scraped Data & Output
+linkedin_images/
+*.csv
+*.xlsx
+*.pdf
+*.md
+!README.md
+output/
+data/
+exports/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Testing
+.nyc_output/
+coverage/
+*.lcov
+
+# Playwright
+playwright-report/
+test-results/
+playwright/.cache/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock

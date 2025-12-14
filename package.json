@@ -1,0 +1,27 @@
+{
+  "name": "linkedin-scraper",
+  "version": "1.0.0",
+  "description": "A comprehensive LinkedIn scraper designed to extract all posts since account creation with enhanced text cleaning, engagement metrics, image downloads, and professional report generation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "linkedin",
+    "scraper",
+    "playwright",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "axios": "^1.6.0",
+    "pdfkit": "^0.14.0",
+    "sharp": "^0.33.0",
+    "commander": "^11.1.0",
+    "markdown-pdf": "^11.0.0"
+  }
+}
